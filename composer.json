@@ -1,0 +1,24 @@
+{
+    "name": "mimha/tag",
+    "description": "add tag model to laravel app",
+    "type": "package",
+    "autoload": {
+        "psr-4": {
+            "Mimha\\Tag\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mim habibi"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Mimha\\Tag\\TagServiceProvider"
+            ]
+        }
+    }
+}
