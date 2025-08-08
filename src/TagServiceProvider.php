@@ -1,6 +1,6 @@
 <?php
 
-namespace Mimha\Tag;
+namespace Mimhab\Tag;
 
 use Illuminate\Support\ServiceProvider;
 

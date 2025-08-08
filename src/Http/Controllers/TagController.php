@@ -1,10 +1,10 @@
 <?php
 
-namespace Mimha\Tag\Http\Controllers;
+namespace Mimhab\Tag\Http\Controllers;
 
 use Illuminate\Http\Request;
 use Illuminate\Routing\Controller as BaseController;
-use Mimha\Tag\Models\Tag;
+use Mimhab\Tag\Models\Tag;
 
 class TagController extends BaseController{
 

@@ -4,7 +4,7 @@
 
 
 
-namespace Mimha\Tag\Models;
+namespace Mimhab\Tag\Models;
 use Illuminate\Database\Eloquent\Model;
 class Tag extends Model
 {
